@@ -24,12 +24,13 @@
 
 ```
 .
-├── index.html          # 主頁面
-├── privacy.html        # 隱私政策頁面
-├── images/
-│   ├── app-icon.png    # 應用圖標
-│   ├── screenshot-*.jpg # 應用截圖
-│   └── *-badge.svg     # 應用商店徽章
+├── web/                # 網頁前端原始碼
+│   ├── index.html      # 主頁面
+│   ├── privacy.html    # 隱私政策頁面
+│   └── images/
+│       ├── app-icon.png
+│       ├── screenshot-*.jpg
+│       └── *-badge.svg
 ├── .gitignore
 ├── LICENSE             # MIT 許可證
 ├── README.md
@@ -42,11 +43,11 @@
    ```bash
    git clone <repo-url>
    ```
-2. 替換 `images/` 中的圖片資源：
+2. 替換 `web/images/` 中的圖片資源：
    - `app-icon.png` — 應用圖標
    - `screenshot-*.jpg` — 應用截圖
    - `*-badge.svg` — 商店下載徽章
-3. 編輯 `index.html` 自訂內容：
+3. 編輯 `web/index.html` 自訂內容：
    - 應用名稱與描述
    - 下載鏈接
    - 功能列表
@@ -56,7 +57,7 @@
 ## 自訂指南
 
 ### 🎨 顏色主題
-在 `index.html` 的 `<style>` 區塊中修改：
+在 `web/index.html` 的 `<style>` 區塊中修改：
 - 頁面背景：`#f8f9fa`
 - 頁腳背景：`#2c3e50`
 - 描述文字：`#666`

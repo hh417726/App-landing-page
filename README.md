@@ -24,12 +24,13 @@ A lightweight, responsive landing page for a macOS translation app. Built with p
 
 ```
 .
-├── index.html          # Main landing page
-├── privacy.html        # Privacy policy page
-├── images/
-│   ├── app-icon.png    # App icon
-│   ├── screenshot-*.jpg # App screenshots
-│   └── *-badge.svg     # App store badges
+├── web/                # Web frontend source
+│   ├── index.html      # Main landing page
+│   ├── privacy.html    # Privacy policy page
+│   └── images/
+│       ├── app-icon.png
+│       ├── screenshot-*.jpg
+│       └── *-badge.svg
 ├── .gitignore
 ├── LICENSE             # MIT license
 ├── README.md
@@ -42,11 +43,11 @@ A lightweight, responsive landing page for a macOS translation app. Built with p
    ```bash
    git clone <repo-url>
    ```
-2. Replace images in `images/`:
+2. Replace images in `web/images/`:
    - `app-icon.png` — your app icon
    - `screenshot-*.jpg` — your screenshots
    - `*-badge.svg` — store badges
-3. Edit `index.html`:
+3. Edit `web/index.html`:
    - App name & description
    - Download links
    - Features list
@@ -56,7 +57,7 @@ A lightweight, responsive landing page for a macOS translation app. Built with p
 ## Customization
 
 ### 🎨 Colors
-Edit the `<style>` section in `index.html`:
+Edit the `<style>` section in `web/index.html`:
 - Background: `#f8f9fa`
 - Footer: `#2c3e50`
 - Description text: `#666`
